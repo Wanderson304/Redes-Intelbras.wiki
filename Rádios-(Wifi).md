@@ -1,6 +1,7 @@
 **Rádios**
 
 Associado a [SGI-CFTV](https://github.com/Wanderson304/SGI-CFTV/wiki/1.0-%E2%80%90-Forma%C3%A7%C3%A3o-inicial) <br>
+Associado a [SGI-CFTV/Rádio](https://github.com/Wanderson304/SGI-CFTV/wiki/9.1-%E2%80%90-Antenas-R%C3%A1dio) <br>
 
 [CFTV IP VIA RADIO WOM 5A MIMO INTELBRAS](https://www.youtube.com/watch?v=irouHG-xmUw) <br>
 [Intelbras WOM 5A MIMO | Configuração AP e Cliente em Modo Bridge](https://www.youtube.com/watch?v=XPfiPrtjJxc) <br>
