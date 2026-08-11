@@ -1,6 +1,6 @@
 **Rádios**
 
-Associado a [https://github.com/Wanderson304/SGI-CFTV/wiki/1.0-%E2%80%90-Forma%C3%A7%C3%A3o-inicial](https://github.com/Wanderson304/SGI-CFTV/wiki/1.0-%E2%80%90-Forma%C3%A7%C3%A3o-inicial) <br>
+Associado a [SGI-CFTV](https://github.com/Wanderson304/SGI-CFTV/wiki/1.0-%E2%80%90-Forma%C3%A7%C3%A3o-inicial) <br>
 
 [CFTV IP VIA RADIO WOM 5A MIMO INTELBRAS](https://www.youtube.com/watch?v=irouHG-xmUw) <br>
 [Câmera IP e vídeo porteiro a longa distância com WOM 5A MIMO G2](https://www.youtube.com/watch?v=zAmm2T1IKG4) <br>
