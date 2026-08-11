@@ -3,17 +3,26 @@
 Associado a [SGI-CFTV](https://github.com/Wanderson304/SGI-CFTV/wiki/1.0-%E2%80%90-Forma%C3%A7%C3%A3o-inicial) <br>
 
 [CFTV IP VIA RADIO WOM 5A MIMO INTELBRAS](https://www.youtube.com/watch?v=irouHG-xmUw) <br>
-[Câmera IP e vídeo porteiro a longa distância com WOM 5A MIMO G2](https://www.youtube.com/watch?v=zAmm2T1IKG4) <br>
 [Intelbras WOM 5A MIMO | Configuração AP e Cliente em Modo Bridge](https://www.youtube.com/watch?v=XPfiPrtjJxc) <br>
+
+**WOM 5A MIMO**
+
+[Câmera IP e vídeo porteiro a longa distância com WOM 5A MIMO G2](https://www.youtube.com/watch?v=zAmm2T1IKG4) <br>
+[CFTV via rádio através do kit WOM 5A MIMO](https://www.youtube.com/watch?v=gofUtRK0vVs) <br>
+[Novos Rádios Outdoor intelbras Wi-Fi 5 AC - WOM AC](https://www.youtube.com/watch?v=mBp26kZPLAc) <br>
+[Instalação KIT Rádio WOM 5A MIMO - INTELBRAS (parte 01)](https://www.youtube.com/watch?v=26ifgsxVrB8) <br>
+[Instalação KIT Rádio WOM 5A MIMO - INTELBRAS (parte 02)](https://www.youtube.com/watch?v=xEm0gUFqWpo) <br>
+
+[Novos Rádios Outdoor intelbras Wi-Fi 5 AC - WOM AC](https://www.youtube.com/watch?v=mBp26kZPLAc) <br>
+[Configurando Ponto a Ponto para CFTV com o WOM AC e WOM AC Max](https://www.youtube.com/watch?v=XW76-VY4Yhs) - [[BASE]] <br>
 
 [Como configurar rádios em projetos de CFTV para elevadores](https://www.youtube.com/watch?v=sDwRnDZ88ZM) <br>
 [COMO INSTALAR CÂMERA NO ELEVADOR SEM FIO USANDO RÁDIO APC 5A-15 INTELBRAS](https://www.youtube.com/watch?v=2ECJdq_Jeu0) <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-
 
 **APC 5A-90 Giga**
 
-[APC 5A90GIGA]() <br>
+[Intelbras APC 5M-90 WISP+ Instalação e Configuração Geral - i5118](https://www.youtube.com/watch?v=YNiSe47AuIM) <br>
+[COMO INSTALAR CÂMERA NO ELEVADOR SEM FIO USANDO RÁDIO APC 5A-15 INTELBRAS](https://www.youtube.com/watch?v=2ECJdq_Jeu0) <br>
+
+
+
