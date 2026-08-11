@@ -22,6 +22,8 @@ Associado a [SGI-CFTV/Rádio](https://github.com/Wanderson304/SGI-CFTV/wiki/9.1-
 
 **APC 5A-90 Giga**
 
+Obs: mais usado em condomínios e pequenas distancias <br>
+
 [Intelbras APC 5M-90 WISP+ Instalação e Configuração Geral - i5118](https://www.youtube.com/watch?v=YNiSe47AuIM) <br>
 [COMO INSTALAR CÂMERA NO ELEVADOR SEM FIO USANDO RÁDIO APC 5A-15 INTELBRAS](https://www.youtube.com/watch?v=2ECJdq_Jeu0) <br>
 
