@@ -37,4 +37,6 @@ Obs: mais usado em condomínios e pequenas distancias <br>
 [Como configurar dois APC 5A como bridge ponto a ponto](https://www.youtube.com/watch?v=uU5fMS95kFU) <br>
 
 
+**Outros**
 
+[WIFI a 1KM com CPE Chinesa Barata - Instalação e Configuração](https://www.youtube.com/watch?v=qX2gp9O8OfU&t=494s) <br>
