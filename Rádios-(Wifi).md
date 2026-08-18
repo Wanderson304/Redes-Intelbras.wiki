@@ -11,6 +11,7 @@ Associado a [SGI-CFTV/Rádio](https://github.com/Wanderson304/SGI-CFTV/wiki/9.1-
 
 [Instalação KIT Rádio WOM 5A MIMO - INTELBRAS (parte 01)](https://www.youtube.com/watch?v=26ifgsxVrB8&t=95s) - [[BASE]] <br>
 [Instalação KIT Rádio WOM 5A MIMO - INTELBRAS (parte 02)](https://www.youtube.com/watch?v=xEm0gUFqWpo&t=24s) - [[BASE]] <br>
+[COMO ENVIAR O SINAL DA INTERNET DO AMPLIMAX A LONGA DISTÂNCIA SEM FIO - CONFIGURAÇÃO COMPLETA](https://www.youtube.com/watch?v=_xJmQcCt7PU) <br>
 
 **WOM 5A MIMO**
 
@@ -33,6 +34,7 @@ Obs: mais usado em condomínios e pequenas distancias <br>
 
 [Intelbras APC 5M-90 WISP+ Instalação e Configuração Geral - i5118](https://www.youtube.com/watch?v=YNiSe47AuIM) <br>
 [COMO INSTALAR CÂMERA NO ELEVADOR SEM FIO USANDO RÁDIO APC 5A-15 INTELBRAS](https://www.youtube.com/watch?v=2ECJdq_Jeu0) <br>
+[Como configurar dois APC 5A como bridge ponto a ponto](https://www.youtube.com/watch?v=uU5fMS95kFU) <br>
 
 
 
