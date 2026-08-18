@@ -5,7 +5,7 @@ Associado a [SGI-CFTV/Rádio](https://github.com/Wanderson304/SGI-CFTV/wiki/9.1-
 
 [CFTV IP VIA RADIO WOM 5A MIMO INTELBRAS](https://www.youtube.com/watch?v=irouHG-xmUw) <br>
 [Intelbras WOM 5A MIMO | Configuração AP e Cliente em Modo Bridge](https://www.youtube.com/watch?v=XPfiPrtjJxc) - Ótimo para distribuição e uso em elevadores <br>
-[Como configurar dois WOM 5A como bridge ponto a ponto](https://www.youtube.com/watch?v=UJ-PmR6-g24) - Ótimo para distribuição e uso em 
+[Como configurar dois WOM 5A como bridge ponto a ponto](https://www.youtube.com/watch?v=UJ-PmR6-g24) - Ótimo para distribuição e uso em elevadores <br>
 [Instalação KIT Rádio WOM 5A MIMO - INTELBRAS (parte 01)](https://www.youtube.com/watch?v=26ifgsxVrB8&t=95s) - [[BASE]] <br>
 [Instalação KIT Rádio WOM 5A MIMO - INTELBRAS (parte 02)](https://www.youtube.com/watch?v=xEm0gUFqWpo&t=24s) - [[BASE]] <br>
 
