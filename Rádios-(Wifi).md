@@ -12,6 +12,7 @@ Associado a [SGI-CFTV/Rádio](https://github.com/Wanderson304/SGI-CFTV/wiki/9.1-
 [Instalação KIT Rádio WOM 5A MIMO - INTELBRAS (parte 01)](https://www.youtube.com/watch?v=26ifgsxVrB8&t=95s) - [[BASE]] <br>
 [Instalação KIT Rádio WOM 5A MIMO - INTELBRAS (parte 02)](https://www.youtube.com/watch?v=xEm0gUFqWpo&t=24s) - [[BASE]] <br>
 [COMO ENVIAR O SINAL DA INTERNET DO AMPLIMAX A LONGA DISTÂNCIA SEM FIO - CONFIGURAÇÃO COMPLETA](https://www.youtube.com/watch?v=_xJmQcCt7PU) <br>
+[VLOG DE INSTALAÇÃO ANTENA VIA RÁDIO PONTO A PONTO WOM5000](https://www.youtube.com/watch?v=LhENxJdD9e8) <br>
 
 **WOM 5A MIMO**
 
@@ -27,6 +28,11 @@ Associado a [SGI-CFTV/Rádio](https://github.com/Wanderson304/SGI-CFTV/wiki/9.1-
 [Como configurar rádios em projetos de CFTV para elevadores](https://www.youtube.com/watch?v=sDwRnDZ88ZM) <br>
 [COMO INSTALAR CÂMERA NO ELEVADOR SEM FIO USANDO RÁDIO APC 5A-15 INTELBRAS](https://www.youtube.com/watch?v=2ECJdq_Jeu0) <br>
 [INSTALAÇAO DE CAMERAS IP COM RADIO WOM 5G](https://www.youtube.com/watch?v=4q2ODLKoEcE) <br>
+
+**WOM 5000i**
+
+[CONFIGURANDO PONTO A PONTO COM WOM 5000i - TUTORIAL COMPLETO](https://www.youtube.com/watch?v=zGAL0zCoA0Q&t=86s) <br>
+[TUTORIAL COMPLETO - COMO CONFIGURAR ANTENA WOM 5000i INTELBRAS - PASSO A PASSO](https://www.youtube.com/watch?v=Tl3v1yc-T6w) <br>
 
 **APC 5A-90 Giga**
 
