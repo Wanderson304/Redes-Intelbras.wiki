@@ -28,6 +28,7 @@ Associado a [SGI-CFTV/Rádio](https://github.com/Wanderson304/SGI-CFTV/wiki/9.1-
 [Como configurar rádios em projetos de CFTV para elevadores](https://www.youtube.com/watch?v=sDwRnDZ88ZM) <br>
 [COMO INSTALAR CÂMERA NO ELEVADOR SEM FIO USANDO RÁDIO APC 5A-15 INTELBRAS](https://www.youtube.com/watch?v=2ECJdq_Jeu0) <br>
 [INSTALAÇAO DE CAMERAS IP COM RADIO WOM 5G](https://www.youtube.com/watch?v=4q2ODLKoEcE) <br>
+[CFTV IP WIRELESS - COMO CONFIGURAR ANTENA WOM 5A MIMO MODO AP PTP | TECHSERVICEONE WELTON](https://www.youtube.com/watch?v=O1U52RviMVs) <br>
 
 **WOM 5000i**
 
