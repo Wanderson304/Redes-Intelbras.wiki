@@ -9,3 +9,5 @@ Associado a [Rede Wi-fi Ubiquiti](https://github.com/Wanderson304/Rede-Wifi-Ubiq
 Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
 Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) <br>
 
+[Fundamentos de redes](https://www.youtube.com/playlist?list=PLds5na9TX3-Kd9pWLDvVFQh-z162tzhox) - [[BASE]] <br>
+
